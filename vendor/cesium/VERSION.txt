@@ -1,0 +1,4 @@
+CesiumJS 1.135.0, distributed from the official cesium npm package.
+https://github.com/CesiumGS/cesium
+Apache License 2.0. Copyright notices are preserved in the distributed files.
+The unused CommonJS/ES module entry bundles are omitted; the browser bundle and runtime resources are unchanged.

@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
-
+Disallow: /kontroll/
+Disallow: /api/
 Sitemap: https://miljobeslut.se/sitemap.xml
